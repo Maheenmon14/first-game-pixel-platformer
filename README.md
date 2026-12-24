@@ -1,6 +1,6 @@
 # First Game Pixel Platformer
 
-A small 2D pixel-art platformer made with **Godot 4.7** and **GDScript**. Run, jump across platforms, collect coins, avoid the mushroom enemies and don't fall off the edge!
+A small 2D pixel-art platformer made with **Godot 4.7** and **GDScript**. Run, jump across platforms, collect coffee beans, avoid the mushroom enemies and don't fall off the edge!
 
 ![Gameplay screenshot](screenshots/gameplay_01.png)
 
@@ -8,6 +8,17 @@ A small 2D pixel-art platformer made with **Godot 4.7** and **GDScript**. Run, j
 
 - **Download (Windows):** go to the [Releases](../../releases) page, download the latest `.zip`, unzip it and run the `.exe`.
 - **Run from source:** see [Running the project in Godot](#running-the-project-in-godot) below.
+
+### If Windows says "Windows protected your PC"
+
+The game is not digitally signed (a signing certificate costs money), so Windows shows a warning the first time you run a small indie game. The game is safe, and you can run it like this:
+
+1. Download `pixel-platformer-windows.zip` from the [Releases](../../releases) page and right-click it, then choose **Extract All**.
+2. Double-click `pixel-platformer.exe`.
+3. When the blue **"Windows protected your PC"** box appears, click **More info**.
+4. Click **Run anyway**.
+
+You only have to do this once. If your browser blocks the download, choose **Keep** in the download list. You can also read the source code in this repository, or build the game yourself in Godot (see [Running the project in Godot](#running-the-project-in-godot)).
 
 ## Controls
 
@@ -20,7 +31,7 @@ A small 2D pixel-art platformer made with **Godot 4.7** and **GDScript**. Run, j
 ## Features
 
 - Smooth run and jump movement with animated idle, run, jump and death animations
-- Cofee beans to collect
+- Coffee beans to collect
 - Mushroom enemies that patrol the platforms
 - Moving platforms that carry the player
 - A kill zone at the bottom of the level: fall in and the death animation plays before the level restarts
@@ -68,11 +79,11 @@ screenshots/           Images used in this README
 
 ## Version control
 
-The project was developed with Git, with regular commits for each feature (player movement, level, enemies, kill zone, and so on). Mistakes were recovered using `git restore` and `git revert`. See the [commit history](../../commits/main) for the full story.
+The project was developed with Git, with regular commits for each feature (player movement, level, enemies, kill zone, and so on). See the [commit history](../../commits/main) for the full story.
 
 ## Credits
 
-- Code, level design and project setup: Maheen memon and https://brackeysgames.itch.io/brackeys-platformer-bundle and watched a youtube tutorial https://www.youtube.com/watch?v=LOhfqjmasi0
-- Pixel art: https://brackeysgames.itch.io/brackeys-platformer-bundle
-- Music and sounds: (https://brackeysgames.itch.io/brackeys-platformer-bundle)
+- Code, level design and project setup: Maheen Memon, following the [Brackeys Godot platformer tutorial](https://www.youtube.com/watch?v=LOhfqjmasi0)
+- Pixel art: based on the [Brackeys Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle), with custom recoloured and redrawn sprites and tiles (the barista, mushroom enemies, coffee beans, platforms and tileset) made with the help of an AI assistant
+- Music and sounds: [Brackeys Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle)
 - Built with the [Godot Engine](https://godotengine.org/)
