@@ -14,6 +14,7 @@
 [ext_resource type="FontFile" uid="uid://cksvp8cjdf18o" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="10_vtaks"]
 [ext_resource type="PackedScene" uid="uid://mpdktetry6l2" path="res://scenes/mushroom_purple.tscn" id="11_kvpfn"]
 [ext_resource type="Script" uid="uid://bh7s7aubj5jsk" path="res://scripts/mushroom_purple.gd" id="13_kvuet"]
+[ext_resource type="PackedScene" path="res://scenes/touch_controls.tscn" id="15_ir15t"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lbhrr"]
 texture = ExtResource("2_yqjtg")
@@ -637,3 +638,5 @@ position = Vector2(951, -76)
 
 [node name="mushroom_green" parent="enemies" unique_id=871850815 instance=ExtResource("7_u5sy4")]
 position = Vector2(56, -187)
+
+[node name="TouchControls" parent="." unique_id=806968997 instance=ExtResource("15_ir15t")]
