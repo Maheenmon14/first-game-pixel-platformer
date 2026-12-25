@@ -16,30 +16,30 @@ anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 24.0
-offset_top = -120.0
-offset_right = 232.0
+offset_top = -152.0
+offset_right = 296.0
 offset_bottom = -24.0
 grow_vertical = 0
 mouse_filter = 2
 
 [node name="Left" type="TouchScreenButton" parent="LeftPad"]
-scale = Vector2(3, 3)
+modulate = Color(1, 1, 1, 0.9)
+scale = Vector2(4, 4)
 texture_normal = ExtResource("1_left")
 texture_pressed = ExtResource("2_leftp")
 passby_press = true
 action = "move_left"
 visibility_mode = 1
-modulate = Color(1, 1, 1, 0.9)
 
 [node name="Right" type="TouchScreenButton" parent="LeftPad"]
-position = Vector2(112, 0)
-scale = Vector2(3, 3)
+modulate = Color(1, 1, 1, 0.9)
+position = Vector2(144, 0)
+scale = Vector2(4, 4)
 texture_normal = ExtResource("3_right")
 texture_pressed = ExtResource("4_rightp")
 passby_press = true
 action = "move_right"
 visibility_mode = 1
-modulate = Color(1, 1, 1, 0.9)
 
 [node name="JumpPad" type="Control" parent="."]
 layout_mode = 3
@@ -48,8 +48,8 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -120.0
-offset_top = -120.0
+offset_left = -152.0
+offset_top = -152.0
 offset_right = -24.0
 offset_bottom = -24.0
 grow_horizontal = 0
@@ -57,9 +57,9 @@ grow_vertical = 0
 mouse_filter = 2
 
 [node name="Jump" type="TouchScreenButton" parent="JumpPad"]
-scale = Vector2(3, 3)
+modulate = Color(1, 1, 1, 0.9)
+scale = Vector2(4, 4)
 texture_normal = ExtResource("5_jump")
 texture_pressed = ExtResource("6_jumpp")
 action = "jump"
 visibility_mode = 1
-modulate = Color(1, 1, 1, 0.9)
